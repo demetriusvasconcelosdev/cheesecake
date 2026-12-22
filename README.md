@@ -13,3 +13,13 @@ Page content stays in the document. Styles and bundled images are served from as
 ## Verification
 
 Open the page through the local server and check the layout at desktop and mobile widths.
+
+<!-- fluxo -->
+## Fluxo da aplicação
+
+Confira as quantidades para seis porções, siga as etapas de preparo e use **Imprimir receita** para levar a lista à cozinha.
+
+**1. Ingredientes e preparo do cheesecake de frutas**
+
+![Ingredientes e preparo do cheesecake de frutas](docs/fluxo/1.png)
+<!-- /fluxo -->
