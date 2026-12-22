@@ -22,4 +22,8 @@ Confira as quantidades para seis porções, siga as etapas de preparo e use **Im
 **1. Ingredientes e preparo do cheesecake de frutas**
 
 ![Ingredientes e preparo do cheesecake de frutas](docs/fluxo/1.png)
+
+**2. Versão de impressão sem o botão de ação**
+
+![Versão de impressão sem o botão de ação](docs/fluxo/2.png)
 <!-- /fluxo -->
